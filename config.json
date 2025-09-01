@@ -1,0 +1,13 @@
+{
+    "ssotoken": {
+        "url": "http://idserver.sinok8s.cn/connect/token",
+        "client_id": "sino.client",
+        "client_secret": "sino.it.secret",
+        "grant_type": "client_credentials",
+        "scope": {
+            "api": "sinoapi"
+        },
+        "expires_in": 1740036314.9828794,
+        "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6IkE2NkJBRDFCNjMwNDg0NTFFQjcyMDA2OTZDMDlBNjZDQTlDQ0YwNEEiLCJ0eXAiOiJKV1QiLCJ4NXQiOiJwbXV0RzJNRWhGSHJjZ0JwYkFtbWJLbk04RW8ifQ.eyJuYmYiOjE3Mzk5NDk5MTEsImV4cCI6MTc0MDAzNjMxMSwiaXNzIjoiaHR0cDovL2lkc2VydmVyLnNpbm9rOHMuY24iLCJhdWQiOiJzaW5vYXBpIiwiY2xpZW50X2lkIjoic2luby5jbGllbnQiLCJyb2xlIjoiQ2xpZW50IiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQ2xpZW50Iiwic2NvcGUiOlsic2lub2FwaSJdfQ.MrFDzAWgqg9svPBR3codX8ZrzUaO3D2WHN4gOKDr1aem_VPDwnpCbuH5N_g2kx0ERcjPl48edOcel94GfBqu3Q2wlR8sY5RE_pNpwfUUC-zpxCQ8C9qqDHGwkV58FO2rD9kR0okB5UmG-z2aYjLP6MRdgo9HNWddKnLC7P6GmHqIRLvsiDOChYCUQbJxkMTMR1TqWHAUdLt5EYInTFYN8fy-J9DyJs-0QqzhQJH7-lHUmwyBEWO7oulNiO0PZZ8Mkwkeenp_Xj7IUxD_-6xh6AMuEWDah2Ncw07VxLhKbMuOsLqMNKMHPYEcNNZdVqwVJ_1OngJ5IU340ufVt90VlA"
+    }
+}
